@@ -8,8 +8,7 @@ A simple scoreboard app built using React.
 
 To run the application, you will need:
 
--   Node.js version 12 or higher
--   NPM version 6 or higher
+-   Node.js version 12
 
 Additionally, in order to run functional tests with Cypress, you will need either Chrome or Firefox installed.
 You may instead use Docker to run Cypress in "headless mode" (see below under `npm run cy:docker`).
